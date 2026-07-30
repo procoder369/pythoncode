@@ -1,0 +1,51 @@
+order_id,date,time,cafe_name,city,product,category,unit_price,quantity,total_amount,payment_method
+1030,2025-01-01,10:01,Sunrise Coffee Co.,Bengaluru,Croissant,Bakery,100,1,100,Card
+1019,2025-01-01,17:15,Sunrise Coffee Co.,Mumbai,Bagel with Cream Cheese,Bakery,130,1,130,UPI
+1015,2025-01-02,08:55,Corner Cafe,Delhi,Espresso,Hot Coffee,120,1,120,Mobile Wallet
+1004,2025-01-02,09:47,Corner Cafe,Chennai,Mocha,Hot Coffee,170,1,170,Card
+1027,2025-01-02,11:44,The Daily Grind,Chennai,Bagel with Cream Cheese,Bakery,130,1,130,UPI
+1031,2025-01-02,18:27,Sunrise Coffee Co.,Kolkata,Americano,Hot Coffee,150,1,150,Mobile Wallet
+1012,2025-01-03,13:58,Riverside Roasters,Bengaluru,Iced Latte,Cold Coffee,170,1,170,Cash
+1005,2025-01-03,14:09,Downtown Brew,Kolkata,Mocha,Hot Coffee,170,1,170,Mobile Wallet
+1003,2025-01-03,16:28,Riverside Roasters,Mumbai,Americano,Hot Coffee,140,1,140,Mobile Wallet
+1036,2025-01-03,18:47,The Daily Grind,Mumbai,Cappuccino,Hot Coffee,170,1,170,Mobile Wallet
+1041,2025-01-04,08:32,Riverside Roasters,Mumbai,Espresso,Hot Coffee,120,1,120,Card
+1049,2025-01-04,16:31,Riverside Roasters,Delhi,Cold Brew,Cold Coffee,170,1,170,Card
+1043,2025-01-05,09:08,Downtown Brew,Delhi,Americano,Hot Coffee,120,1,120,UPI
+1008,2025-01-05,12:31,The Daily Grind,Bengaluru,Cold Brew,Cold Coffee,180,1,180,Mobile Wallet
+1011,2025-01-06,08:10,Corner Cafe,Delhi,Iced Latte,Cold Coffee,180,2,360,Cash
+1013,2025-01-06,10:10,The Daily Grind,Kolkata,Iced Latte,Cold Coffee,190,1,190,Cash
+1006,2025-01-06,10:43,Downtown Brew,Bengaluru,Chai Latte,Tea,120,2,240,Cash
+1025,2025-01-06,13:09,Riverside Roasters,Delhi,Bagel with Cream Cheese,Bakery,100,1,100,Cash
+1002,2025-01-06,16:27,The Daily Grind,Chennai,Americano,Hot Coffee,120,2,240,UPI
+1023,2025-01-06,16:45,Riverside Roasters,Mumbai,Chai Latte,Tea,150,1,150,Card
+1033,2025-01-06,17:40,Sunrise Coffee Co.,Delhi,Bagel with Cream Cheese,Bakery,110,1,110,Mobile Wallet
+1001,2025-01-06,19:32,Sunrise Coffee Co.,Bengaluru,Chocolate Chip Cookie,Bakery,60,1,60,Mobile Wallet
+1039,2025-01-07,13:29,Riverside Roasters,Chennai,Bagel with Cream Cheese,Bakery,120,1,120,Cash
+1038,2025-01-07,17:32,Corner Cafe,Kolkata,Espresso,Hot Coffee,120,1,120,Cash
+1050,2025-01-09,13:12,Sunrise Coffee Co.,Mumbai,Espresso,Hot Coffee,120,1,120,UPI
+1022,2025-01-10,10:39,Riverside Roasters,Delhi,Croissant,Bakery,100,2,200,Mobile Wallet
+1026,2025-01-10,15:38,Corner Cafe,Chennai,Green Tea,Tea,120,1,120,Card
+1016,2025-01-11,09:41,Riverside Roasters,Mumbai,Bagel with Cream Cheese,Bakery,100,2,200,UPI
+1029,2025-01-11,15:39,Sunrise Coffee Co.,Kolkata,Chai Latte,Tea,120,1,120,Mobile Wallet
+1048,2025-01-12,09:32,Corner Cafe,Delhi,Chocolate Chip Cookie,Bakery,50,1,50,Card
+1009,2025-01-13,14:04,Corner Cafe,Kolkata,Chai Latte,Tea,140,1,140,Card
+1040,2025-01-13,16:17,Sunrise Coffee Co.,Bengaluru,Blueberry Muffin,Bakery,100,1,100,Mobile Wallet
+1035,2025-01-13,18:09,The Daily Grind,Kolkata,Latte,Hot Coffee,160,1,160,Mobile Wallet
+1021,2025-01-13,20:07,Downtown Brew,Mumbai,Espresso,Hot Coffee,120,1,120,Card
+1018,2025-01-14,09:49,Sunrise Coffee Co.,Chennai,Chai Latte,Tea,130,1,130,UPI
+1032,2025-01-15,07:30,Riverside Roasters,Bengaluru,Frappuccino,Cold Coffee,200,1,200,Card
+1037,2025-01-15,17:37,Downtown Brew,Mumbai,Bagel with Cream Cheese,Bakery,110,1,110,UPI
+1047,2025-01-17,11:09,The Daily Grind,Chennai,Blueberry Muffin,Bakery,100,1,100,Cash
+1017,2025-01-17,12:38,Sunrise Coffee Co.,Kolkata,Americano,Hot Coffee,130,2,260,Cash
+1024,2025-01-17,19:36,Downtown Brew,Kolkata,Frappuccino,Cold Coffee,190,1,190,Mobile Wallet
+1010,2025-01-18,09:42,The Daily Grind,Chennai,Americano,Hot Coffee,130,1,130,Card
+1045,2025-01-18,19:01,Riverside Roasters,Mumbai,Blueberry Muffin,Bakery,120,2,240,Mobile Wallet
+1014,2025-01-18,20:18,Downtown Brew,Bengaluru,Green Tea,Tea,110,1,110,Card
+1046,2025-01-19,07:31,Downtown Brew,Kolkata,Frappuccino,Cold Coffee,200,2,400,Cash
+1042,2025-01-19,07:34,Downtown Brew,Bengaluru,Blueberry Muffin,Bakery,110,1,110,Cash
+1020,2025-01-19,09:06,Sunrise Coffee Co.,Delhi,Chocolate Chip Cookie,Bakery,60,1,60,Cash
+1007,2025-01-19,12:59,Downtown Brew,Kolkata,Croissant,Bakery,100,1,100,Cash
+1044,2025-01-19,13:56,Sunrise Coffee Co.,Chennai,Chai Latte,Tea,130,1,130,Mobile Wallet
+1034,2025-01-20,11:39,The Daily Grind,Delhi,Americano,Hot Coffee,140,1,140,Mobile Wallet
+1028,2025-01-20,12:04,The Daily Grind,Chennai,Americano,Hot Coffee,130,1,130,Cash
